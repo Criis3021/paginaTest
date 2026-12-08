@@ -1,0 +1,210 @@
+.container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2.4rem;
+}
+
+.form-container {
+    width: 100%;
+    max-width: 46rem;
+    padding: 4rem 4.5rem;
+    background: var(--blanco);
+    border-radius: 1.6rem;
+    border-top: 6px solid var(--rojo-marca);
+    box-shadow: 0 12px 30px rgba(217, 37, 52, 0.12);
+    text-align: center;
+}
+
+.brand-label {
+    margin: 0;
+    color: var(--rojo-marca);
+    font-family: var(--titulos);
+    font-size: 1.2rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+}
+
+.form-container h1 {
+    margin: 0.8rem 0 0;
+    color: var(--negro);
+    font-family: var(--titulos);
+    font-size: 2.8rem;
+}
+
+.subtitle {
+    margin: 0.8rem 0 2.4rem;
+    color: var(--gris-oscuro);
+}
+
+.auth-tabs {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    gap: 0;
+    margin-bottom: 2.4rem;
+    padding: 0.5rem;
+    background: var(--rojo-suave);
+    border-radius: 0.8rem;
+}
+
+.auth-tabs::before {
+    position: absolute;
+    z-index: -1;
+    top: 0.5rem;
+    bottom: 0.5rem;
+    left: 0.5rem;
+    width: calc(50% - 0.5rem);
+    border-radius: 0.6rem;
+    background: var(--rojo-marca);
+    content: "";
+    transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.auth-tabs.register-active::before {
+    transform: translateX(100%);
+}
+
+.auth-tab {
+    position: relative;
+    z-index: 1;
+    flex: 1;
+    margin: 0;
+    padding: 1rem 0.8rem;
+    background: transparent;
+    border: 0;
+    border-radius: 0.6rem;
+    box-shadow: none;
+    color: var(--gris-oscuro);
+    font-size: 1.3rem;
+    letter-spacing: 0;
+    text-transform: none;
+    transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.auth-tab:hover {
+    transform: none;
+    background: transparent;
+    box-shadow: none;
+}
+
+.auth-tab.active,
+.auth-tab.active:hover {
+    color: var(--blanco);
+}
+
+.input-group {
+    height: auto;
+}
+
+.input-field {
+    display: flex;
+    align-items: center;
+    margin: 1.2rem 0;
+    padding: 0 1.2rem;
+    border: 2px solid var(--borde);
+    border-radius: 0.8rem;
+    background: var(--blanco);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.input-field.name-field {
+    height: 0;
+    min-height: 0;
+    max-height: 0;
+    margin: 0;
+    padding-right: 1.2rem;
+    padding-left: 1.2rem;
+    border-width: 0;
+    opacity: 0;
+    visibility: hidden;
+    overflow: hidden;
+    transform: translateY(-0.5rem);
+    transition: height 0.32s ease, max-height 0.32s ease, margin 0.32s ease, padding 0.32s ease, border-width 0.32s ease, opacity 0.22s ease, transform 0.32s ease, visibility 0s linear 0.32s;
+}
+
+.input-field.name-field.is-visible {
+    height: 5.8rem;
+    max-height: 5.8rem;
+    margin: 1.2rem 0;
+    padding-right: 1.2rem;
+    padding-left: 1.2rem;
+    border-width: 2px;
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+    transition-delay: 0s;
+}
+
+.input-field:focus-within {
+    border-color: var(--rojo-marca);
+    box-shadow: 0 0 0 3px rgba(217, 37, 52, 0.12);
+}
+
+.input-field i {
+    color: var(--rojo-marca);
+}
+
+.input-field input {
+    width: 100%;
+    min-width: 0;
+    padding: 1.4rem 1rem;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    color: var(--negro);
+    font-family: var(--parrafos);
+    font-size: 1.5rem;
+}
+
+.input-field input::placeholder {
+    color: #6B7280;
+}
+
+#loginMensaje {
+    min-height: 2rem;
+    margin: 1rem 0;
+    color: var(--rojo-oscuro);
+    font-size: 1.4rem;
+    text-align: left;
+}
+
+.login-success {
+    color: #065F46;
+}
+
+.btn-field {
+    width: 100%;
+}
+
+.btn-field .login-submit {
+    width: 100%;
+}
+
+.back-link {
+    margin: 2rem 0 0;
+    font-size: 1.4rem;
+    text-align: center;
+}
+
+.back-link a {
+    color: var(--rojo-oscuro);
+    font-family: var(--titulos);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.back-link a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+    .form-container {
+        padding: 3rem 2rem;
+    }
+
+    .auth-tab {
+        font-size: 1.2rem;
+    }
+}

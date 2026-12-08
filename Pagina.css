@@ -1,0 +1,572 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Roboto:wght@400;500;700&display=swap');
+
+:root {
+    --rojo-marca: #D92534;
+    --rojo-oscuro: #B01A25;
+    --rojo-suave: #FFF1F2;
+    --durazno-suave: #FFF7ED;
+    --negro: #1A1A1A;
+    --gris-oscuro: #2D2D2D;
+    --gris-claro: #F8F9FA;
+    --blanco: #FFFFFF;
+    --borde: #E5E7EB;
+    --titulos: 'Montserrat', sans-serif;
+    --parrafos: 'Roboto', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+    box-sizing: border-box;
+    font-size: 62.5%; /* 1rem = 10px */
+}
+
+*, *::after, *::before {
+    box-sizing: inherit;
+}
+
+body {
+    font-size: 1.6rem;
+    font-family: var(--parrafos);
+    color: var(--negro);
+    /* Fondo general con degradado cálido sutil en lugar de blanco plano */
+    background: linear-gradient(180deg, #FFF5F5 0%, #FFFFFF 35%, #FFF8F1 70%, #F3F4F6 100%);
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+table {
+    border-collapse: separate;
+    border-spacing: 1.2rem;
+}
+
+table[border="1"] {
+    border: none !important;
+}
+
+hr {
+    border: 0;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, var(--rojo-marca), #F59E0B, transparent);
+    margin: 2.5rem auto;
+    width: 80%;
+}
+
+/* Encabezado con degradado oscuro y acento inferior rojo */
+header#inicio {
+    background: linear-gradient(135deg, #111827 0%, #1F2937 60%, #3B0D11 100%);
+    color: var(--blanco);
+    padding: 1.2rem 2rem;
+    border-bottom: 4px solid var(--rojo-marca);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+header#inicio table {
+    table-layout: fixed;
+}
+
+header#inicio strong {
+    color: var(--blanco);
+    font-family: var(--titulos);
+    font-size: 1.5rem;
+    letter-spacing: 0.5px;
+}
+
+.header-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+}
+
+.header-actions a,
+.header-actions button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1 1 0;
+    min-width: 0;
+    min-height: 4.2rem;
+    margin: 0;
+    padding: 0.7rem 0.5rem;
+    font-size: 1rem;
+    letter-spacing: 0;
+    line-height: 1.2;
+    text-align: center;
+    white-space: normal;
+}
+
+.header-actions .header-button {
+    background: linear-gradient(135deg, var(--rojo-marca) 0%, #E11D48 100%);
+    border-radius: 0.8rem;
+    box-shadow: 0 4px 12px rgba(217, 37, 52, 0.3);
+    color: var(--blanco);
+    font-family: var(--titulos);
+    font-weight: 700;
+    letter-spacing: 0.2px;
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.header-actions .header-button:hover {
+    background: linear-gradient(135deg, var(--rojo-oscuro) 0%, #9F1239 100%);
+    box-shadow: 0 6px 16px rgba(176, 26, 37, 0.45);
+    transform: translateY(-2px);
+}
+
+#estadoUsuario {
+    margin-top: 0.6rem;
+    font-size: 1.3rem;
+    text-align: center;
+}
+
+nav a {
+    color: var(--blanco);
+    text-decoration: none;
+    font-family: var(--titulos);
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin: 0 1rem;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #FDA4AF;
+}
+
+/* Sección Hero (la primera sección después del header) */
+header#inicio + hr + section {
+    background: linear-gradient(135deg, #FFE4E6 0%, #FFF1F2 50%, #FFEDD5 100%);
+    border-radius: 0 0 2.4rem 2.4rem;
+    box-shadow: inset 0 -4px 12px rgba(217, 37, 52, 0.08);
+}
+
+/* Fondos alternados por sección para dar dinamismo visual */
+section#beneficios {
+    background: linear-gradient(135deg, #FFFFFF 0%, #FFF1F2 100%);
+    border-radius: 1.6rem;
+    margin: 1rem 3%;
+    box-shadow: 0 8px 24px rgba(217, 37, 52, 0.06);
+}
+
+section#beneficios td {
+    background-color: var(--blanco);
+    border-top: 4px solid var(--rojo-marca) !important;
+    border-radius: 1.2rem;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.05);
+}
+
+section#productos {
+    background: linear-gradient(180deg, #FFF7ED 0%, #FFE4E6 100%);
+    border-radius: 1.6rem;
+    margin: 1rem 3%;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+}
+
+section#productos table {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.2rem;
+    border-spacing: 0;
+}
+
+section#productos table tbody,
+section#productos table tr {
+    display: contents;
+}
+
+section#productos td {
+    display: block;
+    width: auto;
+    padding: 0 !important;
+    border: 0 !important;
+    background: transparent;
+    vertical-align: top;
+}
+
+section#productos td:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+section#productos .product-card {
+    display: flex;
+    min-height: 40rem;
+    height: 100%;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem;
+    background-color: var(--blanco);
+    border: 1px solid #FECDD3;
+    border-radius: 1.2rem;
+    box-shadow: 0 8px 18px rgba(217, 37, 52, 0.08);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+section#productos .product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(217, 37, 52, 0.16);
+}
+
+section#productos .product-card > img {
+    width: 15rem;
+    height: 15rem;
+    object-fit: cover;
+}
+
+section#productos .product-card h3 {
+    display: flex;
+    min-height: 4.8rem;
+    align-items: center;
+    justify-content: center;
+    margin: 1.2rem 0 0.6rem;
+    text-align: center;
+}
+
+section#productos .product-card > p {
+    margin: 0.6rem 0;
+    text-align: center;
+}
+
+section#productos .product-actions {
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    gap: 0.8rem;
+    margin-top: auto;
+}
+
+section#productos .product-actions a {
+    display: block;
+    text-decoration: none;
+}
+
+section#productos .product-card:not(.product-card-custom) .product-actions a > button:first-child {
+    margin-bottom: 0.8rem;
+}
+
+section#productos .product-actions button {
+    display: block;
+    width: 100%;
+    height: 5.6rem;
+    min-height: 5.6rem;
+    margin: 0;
+    padding: 0.8rem 1rem;
+    line-height: 1.2;
+}
+
+section#productos .product-card-custom > p {
+    margin: auto 0 0;
+}
+
+section#productos .product-card-custom .product-actions {
+    margin-top: auto;
+}
+
+@media (max-width: 850px) {
+    header#inicio table,
+    header#inicio tbody,
+    header#inicio tr {
+        display: block;
+        width: 100%;
+    }
+
+    header#inicio td {
+        display: block;
+        width: 100% !important;
+        padding: 1rem;
+    }
+
+    header#inicio nav a {
+        display: inline-block;
+        margin: 0.4rem 0.8rem;
+    }
+
+    header#inicio .header-actions {
+        max-width: 42rem;
+        margin: auto;
+    }
+
+    section#productos table {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 560px) {
+    section#productos table {
+        grid-template-columns: 1fr;
+    }
+}
+
+section#proceso {
+    background: linear-gradient(135deg, #1F2937 0%, #111827 100%);
+    color: var(--blanco);
+    border-radius: 1.6rem;
+    margin: 1rem 3%;
+}
+
+section#proceso h2,
+section#proceso p,
+section#proceso li {
+    color: var(--blanco);
+}
+
+section#proceso td {
+    background: rgba(255, 255, 255, 0.06);
+    border-radius: 1.2rem;
+    border: 1px solid rgba(255, 255, 255, 0.12) !important;
+}
+
+section#galeria {
+    background: linear-gradient(135deg, #FDF2F8 0%, #FFFBEB 100%);
+    border-radius: 1.6rem;
+    margin: 1rem 3%;
+}
+
+section#galeria td {
+    background-color: var(--blanco);
+    border-radius: 1.2rem;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+}
+
+h1, h2, h3 {
+    font-family: var(--titulos);
+    color: var(--negro);
+}
+
+h1 {
+    font-size: 4.2rem;
+    font-weight: 800;
+    color: var(--rojo-marca);
+    line-height: 1.2;
+    margin-bottom: 1.5rem;
+}
+
+h2 {
+    font-size: 3rem;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 1rem;
+    position: relative;
+}
+
+h3 {
+    font-size: 2rem;
+    color: var(--negro);
+}
+
+section p {
+    font-size: 1.6rem;
+    color: var(--gris-oscuro);
+}
+
+button, input[type="submit"] {
+    background: linear-gradient(135deg, var(--rojo-marca) 0%, #E11D48 100%);
+    color: var(--blanco);
+    font-family: var(--titulos);
+    font-size: 1.4rem;
+    font-weight: 700;
+    padding: 1.1rem 2.2rem;
+    border: none;
+    border-radius: 0.8rem;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 4px 12px rgba(217, 37, 52, 0.3);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+button:hover, input[type="submit"]:hover {
+    background: linear-gradient(135deg, var(--rojo-oscuro) 0%, #9F1239 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(176, 26, 37, 0.45);
+}
+
+#productos button, section button {
+    margin-top: 1rem;
+}
+
+section {
+    padding: 3.5rem 5%;
+}
+
+img {
+    border-radius: 0.8rem;
+    transition: transform 0.3s ease;
+}
+
+#productos img:hover, #galeria img:hover {
+    transform: scale(1.04);
+}
+
+section table table td {
+    background-color: var(--blanco);
+    border-radius: 0.8rem;
+    padding: 1.5rem !important;
+    border: 2px solid #FECDD3 !important;
+}
+
+section table table strong {
+    font-size: 2.4rem;
+    color: var(--rojo-marca);
+    font-family: var(--titulos);
+}
+
+#cotización {
+    background: linear-gradient(180deg, #FFFFFF 0%, #FFF1F2 100%);
+    max-width: 70rem;
+    margin: 4rem auto;
+    padding: 4rem;
+    border-radius: 1.4rem;
+    box-shadow: 0 12px 30px rgba(217, 37, 52, 0.12);
+    border-top: 6px solid var(--rojo-marca);
+    border-bottom: 4px solid #F59E0B;
+    text-align: left !important;
+}
+
+#cotización h2 {
+    text-align: center;
+    margin-bottom: 3rem;
+    color: var(--negro);
+}
+
+#cotización label {
+    font-family: var(--titulos);
+    font-weight: 600;
+    font-size: 1.5rem;
+    display: block;
+    margin-bottom: 0.6rem;
+    color: var(--negro);
+}
+
+#cotización input[type="text"],
+#cotización input[type="email"],
+#cotización select,
+#cotización textarea {
+    width: 100%;
+    padding: 1.2rem 1.5rem;
+    border: 2px solid var(--borde);
+    border-radius: 0.6rem;
+    font-family: var(--parrafos);
+    font-size: 1.6rem;
+    background-color: var(--blanco);
+    outline: none;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+#cotización input[type="text"]:focus,
+#cotización input[type="email"]:focus,
+#cotización select:focus,
+#cotización textarea:focus {
+    border-color: var(--rojo-marca);
+    box-shadow: 0 0 0 3px rgba(217, 37, 52, 0.15);
+}
+
+#cotización textarea {
+    resize: vertical;
+}
+
+#cotización input[type="checkbox"] {
+    accent-color: var(--rojo-marca);
+    width: 1.8rem;
+    height: 1.8rem;
+    cursor: pointer;
+    vertical-align: middle;
+    margin-right: 0.8rem;
+}
+
+footer#contacto {
+    background: linear-gradient(135deg, #111827 0%, #1F2937 70%, #3B0D11 100%);
+    color: var(--blanco);
+    padding: 4rem 2rem 2rem 2rem;
+    border-top: 4px solid var(--rojo-marca);
+}
+
+footer h4 {
+    color: #FDA4AF;
+    font-size: 1.8rem;
+    margin-bottom: 1.2rem;
+    font-family: var(--titulos);
+}
+
+footer p, footer small, footer li {
+    color: #E5E7EB;
+    font-size: 1.4rem;
+}
+
+footer ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+footer ul li {
+    margin-bottom: 0.8rem;
+}
+
+footer a {
+    color: #E5E7EB;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    color: #FDA4AF;
+    text-decoration: underline;
+}
+
+footer tr:last-child td {
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    padding-top: 2rem !important;
+    text-align: center;
+}
+
+/* ===== Clases usadas por script.js ===== */
+button.hover {
+    background-color: var(--rojo-oscuro);
+    transform: translateY(-2px);
+}
+
+button.disabled {
+    background: #9CA3AF !important;
+    box-shadow: none;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.campo-oculto {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease;
+}
+
+#cotización input.error,
+#cotización select.error,
+#cotización textarea.error {
+    border-color: var(--rojo-marca);
+}
+
+.msg-error {
+    display: block;
+    color: var(--rojo-marca);
+    font-size: 1.3rem;
+    margin-top: 0.4rem;
+}
+
+#contador {
+    color: #6B7280;
+}
+
+#resultado {
+    margin-top: 2rem;
+}
+
+#resultado .exito {
+    background-color: #ECFDF5;
+    border: 1px solid #10B981;
+    border-radius: 0.8rem;
+    padding: 1.5rem;
+    color: #065F46;
+}

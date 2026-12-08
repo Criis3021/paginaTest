@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Pagina.css">
+    <link rel="stylesheet" href="style1.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.css" integrity="sha512-Z0kTB03S7BU+JFU0nw9mjSBcRnZm2Bvm0tzOX9/OuOuz01XQfOpa0w/N9u6Jf2f1OAdegdIPWZ9nIZZ+keEvBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <title>Iniciar sesión | Diseño Chavez</title>
+</head>
+<body>
+    <main class="container">
+        <section class="form-container" aria-labelledby="title">
+            <p class="brand-label">DISEÑO CHAVEZ</p>
+            <h1 id="title">Iniciar sesión</h1>
+            <p id="subtitle" class="subtitle">Accede a tu cuenta para continuar</p>
+
+            <div class="auth-tabs" role="tablist" aria-label="Acceso a la cuenta">
+                <button type="button" id="loginTab" class="auth-tab active" role="tab" aria-selected="true">Iniciar sesión</button>
+                <button type="button" id="registerTab" class="auth-tab" role="tab" aria-selected="false">Registrarme</button>
+            </div>
+
+            <form id="authForm" novalidate>
+                <div class="input-group">
+                    <div class="input-field name-field" id="nameField" aria-hidden="true">
+                        <i class="fa-solid fa-user" aria-hidden="true"></i>
+                        <input type="text" id="registerNombre" placeholder="Nombre completo" aria-label="Nombre completo" autocomplete="name">
+                    </div>
+                    <div class="input-field">
+                        <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                        <input type="email" id="loginCorreo" placeholder="Correo electrónico" aria-label="Correo electrónico" autocomplete="email" required>
+                    </div>
+                    <div class="input-field">
+                        <i class="fa-solid fa-lock" aria-hidden="true"></i>
+                        <input type="password" id="loginPassword" placeholder="Contraseña" aria-label="Contraseña" autocomplete="current-password" required>
+                    </div>
+                    <p id="loginMensaje" role="status" aria-live="polite"></p>
+                </div>
+                <div class="btn-field">
+                    <button class="login-submit" id="submitButton" type="submit">Entrar</button>
+                </div>
+                <p class="back-link"><a href="index.html">Volver a Diseño Chavez</a></p>
+            </form>
+        </section>
+    </main>
+    <script src="script1.js"></script>
+</body>
+</html>
