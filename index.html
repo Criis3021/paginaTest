@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diseño Chavez</title>
+    <link rel="stylesheet" href="Pagina.css">
+    <script src="paginascript.js"></script>
+</head>
+<body>
+
+
+    <header id="inicio">
+        <table width="100%" border="1" cellpadding="10" cellspacing="0">
+            <tr>
+                <td width="18%" align="center">
+                    
+                    <img src="Imagenes\CATALOGO.jpg" alt="Logo Diseño Chavez" width="60" style="max-width: 60px; height: auto;">
+                    <br><br>
+                    <strong>Diseño Chavez</strong>
+                </td>
+                <td width="51%" align="center">
+                    <nav>
+                        <a href="#inicio">Inicio</a> | 
+                        <a href="#beneficios">¿Por qué elegirnos?</a> | 
+                        <a href="#productos">Productos</a> | 
+                        <a href="#proceso">Proceso</a> | 
+                        <a href="#galeria">Galería</a> | 
+                        <a href="#contacto">Contacto</a>
+                    </nav>
+                </td>
+                <td width="31%" align="center">
+                    <div class="header-actions">
+                        <a class="header-button" href="#cotización">Hacer Pedido</a>
+                    </div>
+                </td>
+            </tr>
+        </table>
+    </header>
+
+    <hr>
+
+    <section>
+        <table width="100%" border="1" cellpadding="20" cellspacing="0">
+            <tr>
+                <td width="50%" valign="top">
+                    <p><em>• Diseños únicos y personalizados</em></p>
+                    <h1>Dale vida a tus ideas únicas</h1>
+                    <p>Stickers, playeras, tote bags y tazas personalizadas.<br>Tu estilo, nuestro diseño.</p>
+                    
+                    <p>
+                        <a href="#productos"><button type="button">Ver Catálogo &rarr;</button></a>
+                        <a href="#cotización"><button type="button">Contacto</button></a>
+                    </p>
+
+                    <br>
+                    <table width="100%" border="1" cellpadding="5" cellspacing="0">
+                        <tr>
+                            <td align="center">
+                                <strong>500+</strong><br>
+                                <small>Clientes Felices</small>
+                            </td>
+                            <td align="center">
+                                <strong>24h</strong><br>
+                                <small>Entrega Rápida</small>
+                            </td>
+                            <td align="center">
+                                <strong>100%</strong><br>
+                                <small>Personalizable</small>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+                <td width="50%" align="center" valign="middle">
+                    <img src="Imagenes\Principal.jpg" alt="Muestra de productos" width="300" style="max-width: 100%; height: auto;">
+                </td>
+            </tr>
+        </table>
+    </section>
+
+    <br><hr><br>
+
+    <!-- ¿POR QUÉ ELEGIRNOS? / BENEFICIOS -->
+    <section id="beneficios">
+        <div align="center">
+            <h2>¿Por qué elegirnos?</h2>
+            <p>Más que impresión, creamos experiencias únicas que destacan tu estilo</p>
+        </div>
+
+        <table width="100%" border="1" cellpadding="15" cellspacing="10">
+            <tr>
+                <td width="25%" align="center" valign="top">
+                    <h3>Diseños Únicos</h3>
+                    <p>Personaliza cada detalle con nuestros diseñadores expertos. Tu visión, nuestra ejecución.</p>
+                </td>
+                <td width="25%" align="center" valign="top">
+                    <h3>Impresión de Calidad</h3>
+                    <p>Tecnología de impresión de última generación para resultados vibrantes y duraderos.</p>
+                </td>
+                <td width="25%" align="center" valign="top">
+                    <h3>Entrega Rápida</h3>
+                    <p>Procesamos tu pedido en 24-48 horas. Porque tu tiempo es valioso.</p>
+                </td>
+                <td width="25%" align="center" valign="top">
+                    <h3>Garantía Total</h3>
+                    <p>100% satisfacción garantizada. Si no te gusta, lo rehacemos sin costo adicional.</p>
+                </td>
+            </tr>
+        </table>
+    </section>
+
+    <br><hr><br>
+
+    <!-- PRODUCTOS -->
+    <section id="productos">
+        <div align="center">
+            <h2>Nuestro Catálogo</h2>
+            <p>Productos de alta calidad 100% personalizables a tu estilo</p>
+        </div>
+
+        <table width="100%" border="1" cellpadding="15" cellspacing="10">
+            <tr>
+                <td width="33%" align="center" valign="top">
+                    <article class="product-card">
+                        <img src="Imagenes\stickers.jpg" alt="Stickers Personalizados" width="150">
+                        <h3>Stickers Personalizados</h3>
+                        <p>Stickers de alta calidad en cualquier forma y tamaño.</p>
+                        <div class="product-actions">
+                            <a href="#cotización"><button type="button" class="btn-ordenar" data-producto="stickers">Ordenar Ahora</button></a>
+                        </div>
+                    </article>
+                </td>
+
+                <td width="33%" align="center" valign="top">
+                    <article class="product-card">
+                        <img src="Imagenes\Playera.jpg" alt="Playeras Estampadas" width="150">
+                        <h3>Playeras Estampadas</h3>
+                        <p>100% algodón con impresión de alta durabilidad.</p>
+                        <div class="product-actions">
+                            <a href="#cotización"><button type="button" class="btn-ordenar" data-producto="playera">Ordenar Ahora</button></a>
+                        </div>
+                    </article>
+                </td>
+
+                <td width="33%" align="center" valign="top">
+                    <article class="product-card">
+                        <img src="Imagenes\sudadera.jpg" alt="Sudaderas" width="150">
+                        <h3>Sudaderas</h3>
+                        <p>Sudaderas con capucha y diseños personalizados.</p>
+                        <div class="product-actions">
+                            <a href="#cotización"><button type="button" class="btn-ordenar" data-producto="sudadera">Ordenar Ahora</button></a>
+                        </div>
+                    </article>
+                </td>
+            </tr>
+
+            <tr>
+                <td width="33%" align="center" valign="top">
+                    <article class="product-card">
+                        <img src="Imagenes\Bolsa.jpg" alt="Tote Bags" width="150">
+                        <h3>Tote Bags</h3>
+                        <p>Bolsas de tela resistentes con diseños únicos.</p>
+                        <p><strong>Desde $150</strong></p>
+                        <div class="product-actions">
+                            <a href="#cotización"><button type="button" class="btn-ordenar" data-producto="tote_bag">Ordenar Ahora</button></a>
+                        </div>
+                    </article>
+                </td>
+
+                <td width="33%" align="center" valign="top">
+                    <article class="product-card">
+                        <img src="Imagenes\funda.jpg" alt="Fundas para Celular" width="150">
+                        <h3>Fundas para Celular</h3>
+                        <p>Fundas personalizadas para tu smartphone.</p>
+                        <p><strong>Desde $180</strong></p>
+                        <div class="product-actions">
+                            <a href="#cotización"><button type="button" class="btn-ordenar" data-producto="funda">Ordenar Ahora</button></a>
+                        </div>
+                    </article>
+                </td>
+
+                <td width="33%" align="center" valign="middle">
+                    <article class="product-card product-card-custom">
+                        <p><em>¿No ves lo que buscas?</em></p>
+                        <div class="product-actions">
+                            <a href="#cotización"><button type="button" class="btn-ordenar" data-producto="otro">Consulta personalizada</button></a>
+                        </div>
+                    </article>
+                </td>
+            </tr>
+        </table>
+    </section>
+
+    <br><hr><br>
+
+    <!-- PROCESO -->
+    <section id="proceso">
+        <table width="100%" border="1" cellpadding="20" cellspacing="0">
+            <tr>
+                <td align="center">
+                    <h2>¿Listo para crear algo increíble?</h2>
+                    <p>Miles de clientes confían en nosotros para dar vida a sus ideas</p>
+                    <a href="#productos"><button type="button">Explorar Productos</button></a>
+                </td>
+            </tr>
+        </table>
+
+        <br>
+
+        <table width="100%" border="1" cellpadding="15" cellspacing="0">
+            <tr>
+                <td width="50%" valign="top">
+                    <h2>Personalización</h2>
+                    <p>En Diseño Chavez, tu imaginación es el límite. Desde la idea hasta el producto final, te acompañamos en cada paso.</p>
+                    <ol>
+                        <li><strong>Cuéntanos tu idea:</strong> Dinos qué tienes en mente o déjanos ayudarte a crear algo único.</li>
+                        <li><strong>Envía tu diseño:</strong> Comparte tu logo, ilustración o déjanos diseñar para ti.</li>
+                        <li><strong>Aprobación:</strong> Revisamos juntos y ajustamos hasta que quede perfecto.</li>
+                        <li><strong>Impresión:</strong> Producimos e imprimimos con la más alta calidad.</li>
+                    </ol>
+                </td>
+                <td width="50%" align="center" valign="middle">
+                    <img src="Imagenes\muestra.jpg" alt="Muestra de proceso" width="250" style="max-width: 100%; height: auto;">
+                </td>
+            </tr>
+        </table>
+    </section>
+
+    <br><hr><br>
+
+    <!-- GALERÍA -->
+    <section id="galeria">
+        <div align="center">
+            <h2>Galería de Trabajos Recientes</h2>
+            <p>Mira algunos de nuestros diseños más recientes</p>
+        </div>
+
+        <table width="100%" border="1" cellpadding="10" cellspacing="10">
+            <tr>
+                <td width="25%" align="center">
+                    <img src="Imagenes\limincello.jpg" alt="Playera Limoncello" width="120"><br>
+                    <small>Playera Limoncello</small>
+                </td>
+                <td width="25%" align="center">
+                    <img src="Imagenes\brunch.jpg" alt="Playera Brunch" width="120"><br>
+                    <small>Playera Brunch</small>
+                </td>
+                <td width="25%" align="center">
+                    <img src="Imagenes\sudaderaa.jpg" alt="Sudadera" width="120"><br>
+                    <small>Sudadera</small>
+                </td>
+                <td width="25%" align="center">
+                    <img src="Imagenes\Bolsa.jpg" alt="Tote Bag" width="120"><br>
+                    <small>Tote Bag</small>
+                </td>
+            </tr>
+        </table>
+    </section>
+
+    <br><hr><br>
+
+    <!-- SECCIÓN FORMULARIO DE COTIZACIÓN DE COTIZACIÓN SIMPLE -->
+    <section id="cotización" align="center">
+        <h2>Formulario de Cotización</h2>
+
+        <form id="formCotizacion" novalidate>
+
+        <div>
+            <label>Nombre:</label>
+            <input type="text" id="nombre" placeholder="Tu nombre"><br><br>
+        </div>
+
+        <div>
+            <label>Apellidos:</label>
+            <input type="text" id="apellidos" placeholder="Tus apellidos"><br><br>
+        </div>
+
+        <div>
+            <label>Correo:</label>
+            <input type="email" id="correo" placeholder="correo@ejemplo.com"><br><br>
+        </div>
+
+        <div>
+            <label>Producto de interés:</label>
+            <select id="producto">
+                <option value="stickers">Stickers Personalizados</option>
+                <option value="playera">Playeras Estampadas</option>
+                <option value="sudadera">Sudaderas</option>
+                <option value="tote_bag">Tote Bag</option>
+                <option value="funda">Funda para Celular</option>
+                <option value="otro">Otro / Consulta general</option>
+            </select><br><br>
+        </div>
+
+        <div id="campoOtro" class="campo-oculto">
+            <label>¿Qué producto buscas?</label>
+            <input type="text" id="otroProducto" placeholder="Ej. Tazas, gorras, libretas..."><br><br>
+        </div>
+
+        <div>
+            <label>Mensaje / Idea del diseño:</label><br>
+            <textarea id="mensaje" rows="4" cols="40" maxlength="300" placeholder="Escribe detalles de tu diseño..."></textarea>
+            <small id="contador">0 / 300</small><br><br>
+        </div>
+
+        <div>
+            <input type="checkbox" id="novedades">
+            <label for="novedades">Deseo recibir novedades y promociones de Diseño Chavez</label><br><br>
+
+            <input type="checkbox" id="condiciones" checked>
+            <label for="condiciones">Declaro haber leído y aceptar las condiciones sobre protección de datos.</label><br><br>
+        </div>
+
+        <div>
+            <input type="submit" id="enviar" value="Enviar Consulta"><br><br>
+        </div>
+        </form>
+
+        <div id="resultado"></div>
+    </section>
+
+    <br><hr><br>
+
+    <!-- PIE DE PÁGINA / CONTACTO -->
+    <footer id="contacto">
+        <table width="100%" border="1" cellpadding="20" cellspacing="0">
+            <tr>
+                <td width="25%" valign="top">
+                    <img src="Imagenes\CATALOGO.jpg" alt="Logo Diseño Chavez" width="50"><br>
+                    <p><strong>Diseño Chavez</strong></p>
+                    <p><small>Diseño e impresión personalizada de la más alta calidad.</small></p>
+                </td>
+
+                <td width="25%" valign="top">
+                    <h4>Navegación</h4>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#beneficios">¿Por qué elegirnos?</a></li>
+                        <li><a href="#productos">Productos</a></li>
+                        <li><a href="#proceso">Proceso</a></li>
+                        <li><a href="#galeria">Galería</a></li>
+                        <li><a href="#cotización">Cotización</a></li>
+                    </ul>
+                </td>
+
+                <td width="25%" valign="top">
+                    <h4>Productos</h4>
+                    <ul>
+                        <li><a href="#productos">Stickers Personalizados</a></li>
+                        <li><a href="#productos">Playeras Estampadas</a></li>
+                        <li><a href="#productos">Sudaderas</a></li>
+                        <li><a href="#productos">Tote Bags</a></li>
+                        <li><a href="#productos">Fundas para Celular</a></li>
+                    </ul>
+                </td>
+
+                <td width="25%" valign="top">
+                    <h4>Contacto</h4>
+                    <p>
+                        +52 55 9189 2329<br>
+                        contacto@disenochavez.com<br>
+                        Ciudad de México, México
+                    </p>
+                    <p>
+                        <strong>Redes:</strong><br>
+                        Instagram: @disenochavez<br>
+                        Facebook: Diseño Chavez
+                    </p>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="4" align="center">
+                    <small>Hecho con ♥ por Diseño Chavez © 2026</small>
+                </td>
+            </tr>
+        </table>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
